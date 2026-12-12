@@ -7,5 +7,6 @@ city: Surprise
 street: West Waddell Road
 housenumber: "13954"
 phone: +1-623-975-3888
-opening_hours: ""
+opening_hours: Mo-Tu 08:00-18:00; We 08:00-18:30; Th 08:00-18:00; Fr 08:00-18:30;
+    Sa 08:30-15:30
 website: https://locations.theupsstore.com/az/surprise/13954-w-waddel-rd
